@@ -1,0 +1,33 @@
+:root{
+  --green:#0f9d58;
+  --green-dark:#0b7a43;
+  --yellow:#f4c542;
+  --bg:#ffffff;
+  --muted:#6b7280;
+  --card:#f7fff9;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif;margin:0;background:linear-gradient(180deg,#f1fff5 0%, #ffffff 100%);color:#0b2730}
+.container{max-width:1000px;margin:0 auto;padding:24px}
+.site-header{background:linear-gradient(90deg,var(--green) 0%, #69c28a 100%);color:white;padding:28px 0}
+.brand{margin:0;font-size:28px;letter-spacing:1px}
+.tagline{margin:6px 0 0;color:rgba(255,255,255,0.95)}
+.search-section{margin:20px 0;text-align:center}
+#search{width:100%;max-width:640px;padding:12px 16px;border-radius:999px;border:2px solid rgba(11,39,48,0.06);font-size:16px;box-shadow:0 4px 12px rgba(15,157,88,0.06)}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:18px 0}
+.feature-card{background:var(--card);padding:16px;border-radius:10px;border:1px solid rgba(11,39,48,0.04)}
+.feature-card h3{margin:0 0 6px}
+.section-title{margin:18px 0 8px}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.product-card{background:white;border-radius:12px;padding:16px;border:1px solid rgba(11,39,48,0.06);box-shadow:0 6px 18px rgba(11,39,48,0.04);display:flex;flex-direction:column;gap:10px}
+.product-card h4{margin:0}
+.meta{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.badge{padding:6px 10px;border-radius:999px;font-weight:600;font-size:13px;color:white}
+.badge.low{background:#ef4444}
+.badge.medium{background:var(--yellow);color:#24312a}
+.badge.high{background:var(--green-dark)}
+.alt-list{margin:8px 0 0;padding-left:14px}
+.btn{background:transparent;border:0;color:var(--green-dark);font-weight:600;cursor:pointer}
+.btn:focus{outline:2px solid rgba(15,157,88,0.2);outline-offset:3px}
+.site-footer{padding:20px 0;text-align:center;color:var(--muted)}
+@media (prefers-color-scheme:dark){body{background:#071312;color:#c8fff0}.site-header{background:linear-gradient(90deg,#076b44,#198a5c)}.product-card{background:#071c17;border-color:rgba(255,255,255,0.04)}.feature-card{background:#072117}}

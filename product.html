@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Products — Ecocart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-content">
+        <h1 class="brand">Ecocart</h1>
+        <nav class="nav">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="product.html" class="nav-link active">Products</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="search-section">
+      <h2>Search Products</h2>
+      <input id="search" type="search" placeholder="Search products, e.g. shampoo, detergent..." aria-label="Search products">
+    </section>
+
+    <section>
+      <div id="products" class="product-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made with ♻️ — Ecocart mockup</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
